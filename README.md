@@ -80,5 +80,5 @@ Current XP:   Always growing
 </p>
 
 <p align="center">
-  <em>Always ready for the next challenge — in code or in-game.</em>
+  <em>For those who come after.</em>
 </p>
